@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1965393379224944645",
+    "conversation_id": "2117215732111229353",
+    "created_at": "2026-11-02T11:22:21.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T12:22:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117215732111229353"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/siwan_swan_yan…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/siwan_swan_yang/status/2116844457341698155",
+          "start": 34,
+          "url": "https://t.co/AcS0zokHt1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117215732111229353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116844457341698155",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你依菲雅就是那种昨天还和我讨论数学模型怎么建构今天就自杀的那种人。 https://t.co/AcS0zokHt1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965393379224944645",
+        "conversation_id": "2117215732111229353",
+        "created_at": "2026-11-02T11:22:21.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:22:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117215732111229353"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/siwan_swan_yan…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/siwan_swan_yang/status/2116844457341698155",
+              "start": 34,
+              "url": "https://t.co/AcS0zokHt1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117215732111229353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116844457341698155",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你依菲雅就是那种昨天还和我讨论数学模型怎么建构今天就自杀的那种人。 https://t.co/AcS0zokHt1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1837755308174987265",
+        "conversation_id": "2116842690889576533",
+        "created_at": "2026-11-01T10:47:02.000Z",
+        "display_text_range": [
+          13,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:47:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116844457341698155"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "616537873",
+              "start": 0,
+              "username": "aaarjkkmiao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/siwan_swan_yan…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/siwan_swan_yang/status/2116743512809148429",
+              "start": 38,
+              "url": "https://t.co/J6rSUKwoJs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116844457341698155",
+        "in_reply_to_user_id": "616537873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 507,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116743512809148429",
+            "type": "quoted"
+          },
+          {
+            "id": "2116842690889576533",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aaarjkkmiao 你骂我吧😇\n被广东公安炸飞的\n导致你们都被找了😣 https://t.co/J6rSUKwoJs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T12:34:37.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Tsuen Wan, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.10598,
+                  22.37908
+                ],
+                "type": "Point"
+              },
+              "region": "Tsuen Wan"
+            }
+          ]
+        },
+        "description": "“我愿尽余之能力与判断力所及，遵守为病家谋利益之信条，并检柬一切堕落和害人行为，我不得将危害药品给予他人，并不作该项之指导，虽有人请求亦必不与之。”\n|宣誓人——嫌疑人X|🪼沒有標籤，也不需要定義自己|正因神愛世人，世人才予以神的敬稱|好看的@amber_toffee |現涉及10个專業|治愈的资格將由痛苦计量。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 121,
+                "username": "amber_toffee"
+              }
+            ]
+          }
+        },
+        "id": "1965393379224944645",
+        "is_identity_verified": false,
+        "location": "Wan Chai District, Hong Kong",
+        "most_recent_tweet_id": "2117215732111229353",
+        "name": "時璃風医詩🌈🏳️‍🌈",
+        "pinned_tweet_id": "1973880815366123649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965393379224944645/1757425808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973891136327725061/-Pyo_hiN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 148,
+          "like_count": 31059,
+          "listed_count": 3,
+          "media_count": 830,
+          "tweet_count": 7819
+        },
+        "url": "",
+        "username": "hagishigure",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-22T07:26:29.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "20110815.xyz",
+                "end": 23,
+                "expanded_url": "http://20110815.xyz",
+                "start": 0,
+                "url": "https://t.co/Y3sxkYg84B"
+              }
+            ]
+          }
+        },
+        "id": "1837755308174987265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117080272172916784",
+        "name": "Sy Yann（三代账号互 fo 寻回中",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116020802751807488/MK4rN5kf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 113,
+          "following_count": 68,
+          "like_count": 222,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 112
+        },
+        "url": "https://t.co/Y3sxkYg84B",
+        "username": "siwan_swan_yang",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-23T22:30:17.000Z",
+        "description": "喵喵喵喵喵🐈活在幻想中☁️希望咱们每天都能开开心心的☺️☁️成绩倒数(?)☁️查成分互Follow(?)☁️172cm大只肥猪2个月胖10斤🍥31/8/2026小资历🎂14/10/2010天残党 家长半管党(疑似家长党)\n🏳️小号@a0brjkk(负面?🤔)@aaarjkkMeow (\n备用)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 123,
+                "start": 115,
+                "username": "a0brjkk"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "aaarjkkMeow"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shop.aaarjkk.top",
+                "end": 23,
+                "expanded_url": "https://shop.aaarjkk.top/",
+                "start": 0,
+                "url": "https://t.co/lIxlEX52uD"
+              }
+            ]
+          }
+        },
+        "id": "616537873",
+        "is_identity_verified": true,
+        "location": "@aaarjkk (2025.8-2026.8) 永远怀念 ",
+        "most_recent_tweet_id": "2117215673298599957",
+        "name": "喵式茂喵（没有手机版😭）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/616537873/1786621805",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103733863138926592/-g5vl17p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 909,
+          "following_count": 868,
+          "like_count": 14,
+          "listed_count": 2,
+          "media_count": 295,
+          "tweet_count": 1723
+        },
+        "url": "https://t.co/lIxlEX52uD",
+        "username": "aaarjkkmiao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

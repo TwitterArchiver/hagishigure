@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1965393379224944645",
+    "conversation_id": "2129508158812926056",
+    "created_at": "2026-12-06T09:28:04.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T10:28:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129508158812926056"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1445253418742792197",
+          "start": 3,
+          "username": "Neko_Deer"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co",
+          "end": 139,
+          "start": 126,
+          "url": "https://t.co/"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129508158812926056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129496141888909738",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Neko_Deer: ⚠️ 注意！为了自己的安全和隐私，千万不要在这个网站绑定或填写任何真实个人信息。\n\n图二是我们用自家无审查模型扒出来的部分数据，规模有多大大家可以自己看。用户 ID、头像、公开相册、地区信息……不少东西都能被整理出来。… https://t.co/…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 861,
+        "media_key": "3_2129495395781017600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY18x6hbgAA915v.jpg",
+        "width": 945
+      },
+      {
+        "height": 1208,
+        "media_key": "3_2129495395734786049",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY18x6WaEAEZAlW.jpg",
+        "width": 850
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965393379224944645",
+        "conversation_id": "2129508158812926056",
+        "created_at": "2026-12-06T09:28:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:28:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129508158812926056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1445253418742792197",
+              "start": 3,
+              "username": "Neko_Deer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co",
+              "end": 139,
+              "start": 126,
+              "url": "https://t.co/"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129508158812926056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129496141888909738",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Neko_Deer: ⚠️ 注意！为了自己的安全和隐私，千万不要在这个网站绑定或填写任何真实个人信息。\n\n图二是我们用自家无审查模型扒出来的部分数据，规模有多大大家可以自己看。用户 ID、头像、公开相册、地区信息……不少东西都能被整理出来。… https://t.co/…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129495395781017600",
+            "3_2129495395734786049"
+          ]
+        },
+        "author_id": "1445253418742792197",
+        "conversation_id": "2129496141888909738",
+        "created_at": "2026-12-06T08:40:19.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:40:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129496141888909738"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7UjBQsOlV1",
+              "end": 133,
+              "expanded_url": "https://x.com/Neko_Deer/status/2129496141888909738/photo/1",
+              "media_key": "3_2129495395781017600",
+              "start": 110,
+              "url": "https://t.co/7UjBQsOlV1"
+            },
+            {
+              "display_url": "pic.x.com/7UjBQsOlV1",
+              "end": 133,
+              "expanded_url": "https://x.com/Neko_Deer/status/2129496141888909738/photo/2",
+              "media_key": "3_2129495395734786049",
+              "start": 110,
+              "url": "https://t.co/7UjBQsOlV1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129496141888909738",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129495395781017600"
+          },
+          {
+            "media_key": "3_2129495395734786049"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 249,
+                "start": 244,
+                "tag": "网络隐私"
+              },
+              {
+                "end": 255,
+                "start": 250,
+                "tag": "隐私安全"
+              },
+              {
+                "end": 261,
+                "start": 256,
+                "tag": "数据泄露"
+              },
+              {
+                "end": 269,
+                "start": 262,
+                "tag": "个人信息保护"
+              },
+              {
+                "end": 274,
+                "start": 270,
+                "tag": "MTF"
+              },
+              {
+                "end": 281,
+                "start": 275,
+                "tag": "跨性别社群"
+              },
+              {
+                "end": 287,
+                "start": 282,
+                "tag": "网络安全"
+              },
+              {
+                "end": 293,
+                "start": 288,
+                "tag": "用户数据"
+              },
+              {
+                "end": 299,
+                "start": 294,
+                "tag": "隐私保护"
+              },
+              {
+                "end": 305,
+                "start": 300,
+                "tag": "网站安全"
+              },
+              {
+                "end": 311,
+                "start": 306,
+                "tag": "数据安全"
+              },
+              {
+                "end": 315,
+                "start": 312,
+                "tag": "避雷"
+              },
+              {
+                "end": 322,
+                "start": 316,
+                "tag": "互联网安全"
+              },
+              {
+                "end": 328,
+                "start": 323,
+                "tag": "信息安全"
+              }
+            ]
+          },
+          "text": "⚠️ 注意！为了自己的安全和隐私，千万不要在这个网站绑定或填写任何真实个人信息。\n\n图二是我们用自家无审查模型扒出来的部分数据，规模有多大大家可以自己看。用户 ID、头像、公开相册、地区信息……不少东西都能被整理出来。\n\n据我们目前掌握的情况，该网站的数据以明文形式存储，服务器也位于国内。说实话，这就很值得让人警惕了。\n\n作为一个药商，应该比谁都清楚隐私对这个群体意味着什么。结果反手做出这样一个网站，把用户信息集中起来？\n\n做这个网站到底是为了什么？背后有什么考虑？目前不得而知。\n\n#网络隐私 #隐私安全 #数据泄露 #个人信息保护 #MTF #跨性别社群 #网络安全 #用户数据 #隐私保护 #网站安全 #数据安全 #避雷 #互联网安全 #信息安全"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 647,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "⚠️ 注意！为了自己的安全和隐私，千万不要在这个网站绑定或填写任何真实个人信息。\n\n图二是我们用自家无审查模型扒出来的部分数据，规模有多大大家可以自己看。用户 ID、头像、公开相册、地区信息……不少东西都能被整理出来。 https://t.co/7UjBQsOlV1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T12:34:37.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Tsuen Wan, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.10598,
+                  22.37908
+                ],
+                "type": "Point"
+              },
+              "region": "Tsuen Wan"
+            }
+          ]
+        },
+        "description": "“我愿尽余之能力与判断力所及，遵守为病家谋利益之信条，并检柬一切堕落和害人行为，我不得将危害药品给予他人，并不作该项之指导，虽有人请求亦必不与之。”\n|宣誓人——嫌疑人X|🪼沒有標籤，也不需要定義自己|正因神愛世人，世人才予以神的敬稱|好看的@amber_toffee |現涉及10个專業|治愈的资格將由痛苦计量。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 121,
+                "username": "amber_toffee"
+              }
+            ]
+          }
+        },
+        "id": "1965393379224944645",
+        "is_identity_verified": false,
+        "location": "Wan Chai District, Hong Kong",
+        "most_recent_tweet_id": "2129508158812926056",
+        "name": "時璃風医詩🌈🏳️‍🌈",
+        "pinned_tweet_id": "1973880815366123649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965393379224944645/1757425808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973891136327725061/-Pyo_hiN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 909,
+          "following_count": 148,
+          "like_count": 31677,
+          "listed_count": 3,
+          "media_count": 850,
+          "tweet_count": 8133
+        },
+        "url": "",
+        "username": "hagishigure",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-05T05:04:11.000Z",
+        "description": "这里是Magma! | MtF扩列Q群: 1134150852 | API中转站Q群:1020991480",
+        "id": "1445253418742792197",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129496141888909738",
+        "name": "江千梓",
+        "pinned_tweet_id": "2128390717664080091",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1445253418742792197/1778152138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125828997900836864/MzAzf8J6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2508,
+          "following_count": 7467,
+          "like_count": 17598,
+          "listed_count": 2,
+          "media_count": 7,
+          "tweet_count": 643
+        },
+        "url": "",
+        "username": "Neko_Deer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
